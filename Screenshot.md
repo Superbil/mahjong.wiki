@@ -1,0 +1,1 @@
+[[http://mahjong.googlecode.com/files/mahjong%20screenshot.png]]
